@@ -1,0 +1,22 @@
+[project]
+name = "amman-catering-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ffion Rees", email = "frees@aforza.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+]
+
+[project.scripts]
+amman-catering-project = "amman_catering_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.fastapi]
+entrypoint = "src.amman_catering_project.main:app"
