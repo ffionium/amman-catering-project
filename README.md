@@ -1,0 +1,1 @@
+1. Run server: uv run fastapi dev

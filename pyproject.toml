@@ -20,3 +20,32 @@ build-backend = "uv_build"
 
 [tool.fastapi]
 entrypoint = "src.amman_catering_project.main:app"
+
+[tool.ruff]
+target-version = "py313"
+src = ["src"]
+
+[tool.ruff.lint]
+# Defaults already include undefined names (F821) and syntax errors.
+# These extras catch the tab/space mistakes that crash the server,
+# plus FastAPI-specific rules.
+extend-select = ["E101", "W191", "FAST"]
+
+[tool.ruff.format]
+indent-style = "space"
+quote-style = "single"
+
+[tool.ty.environment]
+python-version = "3.13"
+
+[tool.pytest.ini_options]
+# src/amman_catering_project/test_scripts.py makes real HTTP calls on import,
+# so only collect tests from the tests folder.
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "ty>=1.0.0",
+]
