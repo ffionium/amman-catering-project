@@ -39,9 +39,9 @@ quote-style = "single"
 python-version = "3.13"
 
 [tool.pytest.ini_options]
-# src/amman_catering_project/test_scripts.py makes real HTTP calls on import,
+# src/scripts/test_scripts.py makes real HTTP calls on import,
 # so only collect tests from the tests folder.
-testpaths = ["tests"]
+testpaths = ["src/tests"]
 
 [dependency-groups]
 dev = [

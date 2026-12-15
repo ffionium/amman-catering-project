@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Shinra Electric Power Company",
+        "address": "Shinra Building, Midgar Sector 0, Midgar",
+        "main_contact": "CU-0001",
+        "credit": "25000.00",
+        "company_account_contact_email": "catering@shinra.example.com",
+        "company_account_contact_number": "01234500001",
+        "id": "CA-0001"
+    },
+    {
+        "name": "Seventh Heaven",
+        "address": "Sector 7 Slums, Midgar",
+        "main_contact": "CU-0003",
+        "credit": "350.50",
+        "company_account_contact_email": "tifa@seventhheaven.example.com",
+        "company_account_contact_number": "01234500002",
+        "id": "CA-0002"
+    },
+    {
+        "name": "Highwind Aerospace",
+        "address": "Rocket Town Launch Pad, Rocket Town",
+        "main_contact": "CU-0005",
+        "credit": "4200.00",
+        "company_account_contact_email": "cid@highwindaerospace.example.com",
+        "company_account_contact_number": "01234500003",
+        "id": "CA-0003"
+    },
+    {
+        "name": "Gold Saucer Entertainment",
+        "address": "Gold Saucer Plaza, Corel Desert",
+        "main_contact": "CU-0007",
+        "credit": "12750.75",
+        "company_account_contact_email": "events@goldsaucer.example.com",
+        "company_account_contact_number": "01234500004",
+        "id": "CA-0004"
+    }
+]
