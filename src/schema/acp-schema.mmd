@@ -1,0 +1,42 @@
+erDiagram
+    COMPANY_ACCOUNT {
+        string Name
+        string Id PK "Unique. Format: CA-0001"
+        string Address
+        string Main_Contact FK "Looks up to Customer record"
+        decimal Credit "Money owed"
+        string Company_Account_Contact_Email
+        string Company_Account_Contact_Number "Digits only"
+    }
+
+    CUSTOMER {
+        string Name
+        string Id PK "Unique. Format: CU-0001"
+        string Company_Account FK "Looks up to Company_Account record"
+        string Customer_Contact_Email
+        string Customer_Contact_Number "Digits only"
+    }
+
+    JOB {
+        string Name "Short description"
+        string Id PK "Unique. Format: JB-0001"
+        string Company_Account FK "Looks up to Company_Account record"
+        string Customer FK "Looks up to Customer record"
+        string Details "Long description"
+        decimal Cost "Job price"
+        datetime Request_Date "When job was requested"
+        datetime Completion_Date "When job was completed. Empty until complete"
+    }
+
+    AMMAN_CATERING_STAFF {
+        string Name
+        string Id PK "Unique. Format: AC-0001"
+        string Role
+        string Staff_Contact_Email
+        string Staff_Contact_Number "Digits only"
+    }
+
+    COMPANY_ACCOUNT ||--o{ CUSTOMER : "has"
+    COMPANY_ACCOUNT |o--o| CUSTOMER : "main contact"
+    COMPANY_ACCOUNT ||--o{ JOB : "has jobs (via Job.Company_Account)"
+    CUSTOMER ||--o{ JOB : "requests"

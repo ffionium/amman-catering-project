@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Cloud Strife",
+        "role": "Head Chef",
+        "staff_contact_email": "cloud@ammancatering.example.com",
+        "staff_contact_number": "07700910001",
+        "id": "AC-0001"
+    },
+    {
+        "name": "Aerith Gainsborough",
+        "role": "Floral & Table Decorator",
+        "staff_contact_email": "aerith@ammancatering.example.com",
+        "staff_contact_number": "07700910002",
+        "id": "AC-0002"
+    },
+    {
+        "name": "Yuffie Kisaragi",
+        "role": "Delivery Driver",
+        "staff_contact_email": "yuffie@ammancatering.example.com",
+        "staff_contact_number": "07700910003",
+        "id": "AC-0003"
+    },
+    {
+        "name": "Vincent Valentine",
+        "role": "Night Shift Supervisor",
+        "staff_contact_email": "vincent@ammancatering.example.com",
+        "staff_contact_number": "07700910004",
+        "id": "AC-0004"
+    },
+    {
+        "name": "Red XIII",
+        "role": "Sous Chef",
+        "staff_contact_email": "redxiii@ammancatering.example.com",
+        "staff_contact_number": "07700910005",
+        "id": "AC-0005"
+    },
+    {
+        "name": "Cosmo Candle",
+        "role": "Event Coordinator",
+        "staff_contact_email": "",
+        "staff_contact_number": "07700910006",
+        "id": "AC-0006"
+    }
+]

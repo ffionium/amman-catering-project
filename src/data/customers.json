@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Rufus Shinra",
+        "company_account": "CA-0001",
+        "customer_contact_email": "rufus@shinra.example.com",
+        "customer_contact_number": "07700900001",
+        "id": "CU-0001"
+    },
+    {
+        "name": "Reno",
+        "company_account": "CA-0001",
+        "customer_contact_email": "reno@shinra.example.com",
+        "customer_contact_number": "07700900002",
+        "id": "CU-0002"
+    },
+    {
+        "name": "Tifa Lockhart",
+        "company_account": "CA-0002",
+        "customer_contact_email": "tifa@seventhheaven.example.com",
+        "customer_contact_number": "07700900003",
+        "id": "CU-0003"
+    },
+    {
+        "name": "Barret Wallace",
+        "company_account": "CA-0002",
+        "customer_contact_email": "barret@seventhheaven.example.com",
+        "customer_contact_number": "07700900004",
+        "id": "CU-0004"
+    },
+    {
+        "name": "Cid Highwind",
+        "company_account": "CA-0003",
+        "customer_contact_email": "cid@highwindaerospace.example.com",
+        "customer_contact_number": "07700900005",
+        "id": "CU-0005"
+    },
+    {
+        "name": "Shera",
+        "company_account": "CA-0003",
+        "customer_contact_email": "shera@highwindaerospace.example.com",
+        "customer_contact_number": "07700900006",
+        "id": "CU-0006"
+    },
+    {
+        "name": "Dio",
+        "company_account": "CA-0004",
+        "customer_contact_email": "dio@goldsaucer.example.com",
+        "customer_contact_number": "07700900007",
+        "id": "CU-0007"
+    },
+    {
+        "name": "Cait Sith",
+        "company_account": "CA-0004",
+        "customer_contact_email": "caitsith@goldsaucer.example.com",
+        "customer_contact_number": "07700900008",
+        "id": "CU-0008"
+    }
+]
